@@ -1,0 +1,1 @@
+"""LU-HRMS UI package."""
